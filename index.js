@@ -1,18 +1,16 @@
 const express = require("express");
 const jwt = require("jsonwebtoken");
 const { authMiddleware } = require("./middleware")
+const { userModel, organizationModel } = require("./models");
 // username, passowrd
 // organizations
 // boards
 // issues
 
-let USERS_ID = 1;
-let ORGANIZATION_ID = 1;
 let BOARDS_ID = 1;
 let ISSUES_ID = 1;
 
-const USERS = [];
-const ORGANIZATIONS = [];
+
 const BOARDS = [];
 const ISSUES = [];
 
